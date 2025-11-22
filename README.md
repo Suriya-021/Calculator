@@ -1,3 +1,3 @@
 # Calculator
 
-It is a Calci with just HTML
+It is a Calculater with just HTML
